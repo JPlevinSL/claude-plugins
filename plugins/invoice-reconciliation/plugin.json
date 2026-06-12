@@ -1,0 +1,14 @@
+{
+	"id": "com.scottlogic.invoice-reconciliation",
+	"name": "Invoice Reconciliation",
+	"description": "Reconciles vendor invoices against purchase orders and produces a reconciliation report flagging mismatches.",
+	"version": "1.0.0",
+	"author": "BizOps",
+	"skills": ["skills/reconcile-invoices.md"],
+	"connectors": [],
+	"agents": [],
+	"settings": {
+		"autoactivate": false,
+		"scope": ["folder"]
+	}
+}

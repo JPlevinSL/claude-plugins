@@ -1,0 +1,13 @@
+{
+	"name": "sl-plugins",
+	"owner": {
+		"name": "AIBE"
+	},
+	"plugins": [
+		{
+		"name":"plugin-publisher",
+		"source":"./plugins/plugin-publisher",
+		"description":"Guided workflow for publishing plugins to marketplace"
+		}
+	]			
+}
